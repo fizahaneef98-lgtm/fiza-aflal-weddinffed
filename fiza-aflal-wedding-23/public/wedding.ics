@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aflal and Fiza//Wedding Invitation//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fiza-aflal-wedding-20261223@invitation
+DTSTAMP:20261207T000000Z
+DTSTART:20261223T053000Z
+DTEND:20261223T053000Z
+SUMMARY:Wedding of Mohammed Aflal P & Fiza Haneef TP
+LOCATION:Lotus Convention Center\, Thalassery\, Kerala\, India
+GEO:11.7548125;75.4938125
+DESCRIPTION:Together with their families\, Mohammed Aflal P & Fiza Haneef 
+ TP request the pleasure of your presence.\n23 December 2026 · 11:00 AM (I
+ ST)\nDirections: https://www.google.com/maps/dir/?api=1&destination=11.754
+ 8125%2C75.4938125
+URL:https://www.google.com/maps/dir/?api=1&destination=11.7548125%2C75.493
+ 8125
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Aflal & Fiza wedding tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
